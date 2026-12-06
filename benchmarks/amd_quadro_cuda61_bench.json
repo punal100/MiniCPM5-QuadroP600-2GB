@@ -1,0 +1,167 @@
+[
+  {
+    "name": "vega11_vulkan_dense_t8",
+    "ready": true,
+    "load_s": 3.57,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 11.44,
+        "prompt_n": 21,
+        "prompt_tok_s": 13.71,
+        "predicted_n": 62,
+        "decode_tok_s": 6.27,
+        "has_391": true,
+        "content_tail": "391"
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 22.9,
+        "prompt_n": 24,
+        "prompt_tok_s": 18.08,
+        "predicted_n": 160,
+        "decode_tok_s": 7.42,
+        "has_391": null,
+        "content_tail": ""
+      }
+    ],
+    "nvidia_smi": "3 MiB, 1964 MiB, 42",
+    "tasklist": "\"llama-server.exe\",\"10516\",\"Services\",\"0\",\"98,38,296 K\"",
+    "mem_lines": [
+      "[wsp-f16] promoted 8 resident tensors to native F16 (+16.00 MiB on Vulkan1) from 'C:\\llm_workspace\\overlays\\ovl_set1_shexp20_27_bf16.f16ovl' (source='hf_openbmb/MiniCPM5-15B-A2.5B_BF16_to_F16'; base GGUF untouched)",
+      "[loop] hard early-exit enabled: hard_ee_cos=0.0000, think_only=on, log=off (16.0 KiB on Vulkan1)"
+    ]
+  },
+  {
+    "name": "quadro_p600_cuda61_dense_ngl28_c4096",
+    "ready": true,
+    "load_s": 11.08,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 10.53,
+        "prompt_n": 21,
+        "prompt_tok_s": 15.72,
+        "predicted_n": 62,
+        "decode_tok_s": 6.76,
+        "has_391": true,
+        "content_tail": "391"
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 20.63,
+        "prompt_n": 24,
+        "prompt_tok_s": 17.7,
+        "predicted_n": 160,
+        "decode_tok_s": 8.31,
+        "has_391": null,
+        "content_tail": ""
+      }
+    ],
+    "nvidia_smi": "1939 MiB, 29 MiB, 50",
+    "tasklist": "\"llama-server.exe\",\"19028\",\"Services\",\"0\",\"91,48,756 K\"",
+    "mem_lines": [
+      "[wsp-f16] promoted 8 resident tensors to native F16 (+16.00 MiB on CUDA0) from 'C:\\llm_workspace\\overlays\\ovl_set1_shexp20_27_bf16.f16ovl' (source='hf_openbmb/MiniCPM5-15B-A2.5B_BF16_to_F16'; base GGUF untouched)",
+      "[loop] hard early-exit enabled: hard_ee_cos=0.0000, think_only=on, log=off (16.1 KiB on CUDA0)"
+    ]
+  },
+  {
+    "name": "quadro_p600_cuda61_dense_ngl18_c4096",
+    "ready": true,
+    "load_s": 3.55,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 9.84,
+        "prompt_n": 21,
+        "prompt_tok_s": 14.31,
+        "predicted_n": 62,
+        "decode_tok_s": 7.42,
+        "has_391": true,
+        "content_tail": "391"
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 24.28,
+        "prompt_n": 24,
+        "prompt_tok_s": 16.18,
+        "predicted_n": 160,
+        "decode_tok_s": 7.02,
+        "has_391": null,
+        "content_tail": ""
+      }
+    ],
+    "nvidia_smi": "1943 MiB, 25 MiB, 50",
+    "tasklist": "\"llama-server.exe\",\"21920\",\"Services\",\"0\",\"89,79,440 K\"",
+    "mem_lines": [
+      "[wsp-f16] promoted 8 resident tensors to native F16 (+16.00 MiB on CUDA0) from 'C:\\llm_workspace\\overlays\\ovl_set1_shexp20_27_bf16.f16ovl' (source='hf_openbmb/MiniCPM5-15B-A2.5B_BF16_to_F16'; base GGUF untouched)",
+      "[loop] hard early-exit enabled: hard_ee_cos=0.0000, think_only=on, log=off (16.1 KiB on CUDA0)"
+    ]
+  },
+  {
+    "name": "quadro_p600_cuda61_looped_blk12_27_c2048",
+    "ready": true,
+    "load_s": 3.53,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 9.02,
+        "prompt_n": 21,
+        "prompt_tok_s": 16.04,
+        "predicted_n": 62,
+        "decode_tok_s": 8.05,
+        "has_391": true,
+        "content_tail": "391"
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 21.5,
+        "prompt_n": 24,
+        "prompt_tok_s": 19.36,
+        "predicted_n": 160,
+        "decode_tok_s": 7.9,
+        "has_391": null,
+        "content_tail": ""
+      }
+    ],
+    "nvidia_smi": "1957 MiB, 11 MiB, 52",
+    "tasklist": "\"llama-server.exe\",\"19640\",\"Services\",\"0\",\"89,12,084 K\"",
+    "mem_lines": [
+      "[wsp-f16] promoted 8 resident tensors to native F16 (+16.00 MiB on CUDA0) from 'C:\\llm_workspace\\overlays\\ovl_set1_shexp20_27_bf16.f16ovl' (source='hf_openbmb/MiniCPM5-15B-A2.5B_BF16_to_F16'; base GGUF untouched)",
+      "[loop] hard early-exit enabled: hard_ee_cos=0.0000, think_only=on, log=off (16.1 KiB on CUDA0)"
+    ]
+  },
+  {
+    "name": "quadro_p600_cuda61_dense_ngl12_c2048",
+    "ready": true,
+    "load_s": 3.52,
+    "prompts": [
+      {
+        "id": "arith_smoke",
+        "wall_s": 8.07,
+        "prompt_n": 21,
+        "prompt_tok_s": 15.49,
+        "predicted_n": 62,
+        "decode_tok_s": 9.26,
+        "has_391": true,
+        "content_tail": "391"
+      },
+      {
+        "id": "sustained_160",
+        "wall_s": 17.87,
+        "prompt_n": 24,
+        "prompt_tok_s": 17.45,
+        "predicted_n": 160,
+        "decode_tok_s": 9.71,
+        "has_391": null,
+        "content_tail": ""
+      }
+    ],
+    "nvidia_smi": "1961 MiB, 7 MiB, 55",
+    "tasklist": "\"llama-server.exe\",\"19388\",\"Services\",\"0\",\"88,99,984 K\"",
+    "mem_lines": [
+      "[wsp-f16] promoted 8 resident tensors to native F16 (+16.00 MiB on CUDA0) from 'C:\\llm_workspace\\overlays\\ovl_set1_shexp20_27_bf16.f16ovl' (source='hf_openbmb/MiniCPM5-15B-A2.5B_BF16_to_F16'; base GGUF untouched)",
+      "[loop] hard early-exit enabled: hard_ee_cos=0.0000, think_only=on, log=off (16.1 KiB on CUDA0)"
+    ]
+  }
+]

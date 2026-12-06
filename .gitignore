@@ -1,0 +1,10 @@
+*.gguf
+*.bin
+*.loopbin
+*.f16ovl
+*.wspbin
+*.log
+.DS_Store
+__pycache__/
+.temp/
+

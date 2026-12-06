@@ -1,0 +1,39 @@
+{
+  "setup": "AMD Setup 2/3 — CPU + GPU (Ryzen 5 PRO 3400GE CPU + NVIDIA Quadro P600 2 GB CUDA sm_61)",
+  "hardware": {
+    "cpu": "AMD Ryzen 5 PRO 3400GE (4C/8T Zen+, AVX2, 35W)",
+    "dgpu": "NVIDIA Quadro P600 (Pascal sm_61, 2,048 MiB GDDR5, 64.1 GB/s)",
+    "ram": "16 GB DDR4"
+  },
+  "stack": {
+    "binary": "bin-cuda61/llama-server.exe (CUDA 12.2 sm_61, FlashAttention all-quants)",
+    "model": "MiniCPM5-15B-A2.5B-Q4_K_M.gguf (28L non-looped clean offload)",
+    "flags": "-ngl 99 -t 8 -b 128 -ub 64 -c 4096 -ctk q8_0 -ctv q8_0 -fa on -fit off -np 1 --no-mmap -ot \"\\.ffn_.*_exps\\.weight=CPU\" -ot \"(token_embd|output)\\.weight=CPU\" --cache-ram 0 --ctx-checkpoints 0 --min-p 0 --jinja"
+  },
+  "telemetry": {
+    "ready_s": 35,
+    "p600_vram_used_mib": 727,
+    "p600_vram_total_mib": 2048,
+    "p600_temp_c": 45
+  },
+  "probes": [
+    {
+      "id": "arith_17x23",
+      "pass": true,
+      "answer_tail": "391",
+      "prompt_tok_s": 20.46,
+      "decode_tok_s": 11.13,
+      "predicted_n": 56,
+      "wall_s": 6.27
+    },
+    {
+      "id": "math_crt_808",
+      "pass": true,
+      "answer_tail": "\\boxed{808}",
+      "prompt_tok_s": 6.42,
+      "decode_tok_s": 10.24,
+      "predicted_n": 673,
+      "wall_s": 73.53
+    }
+  ]
+}
