@@ -17,7 +17,7 @@ All accuracy benchmarks run deterministically (`temperature=0.0`, `max_tokens=10
 
 | Configuration | Layer Placement | Benchmark / Score | Prefill | Decode | Peak VRAM (Temp) | Verification & Loop Stability |
 |---|---|---|---:|---:|---:|---|
-| **Standard 28-Layer Hybrid (Recommended for 2 GB P600)** | All 28 dense attention + shared experts + 8-bit KV cache on Quadro P600; routed MoE experts + embeddings on CPU | **42-Task Suite: `41/42` (97.6%)** (`12/12` Math · `9/10` Code · `12/12` No-Hallu · `8/8` Anti-Rep) | `7.18 tok/s` | **`10.46 tok/s`** (`11.05` peak) | **`727 / 2,048 MiB`** (`45 °C`) | **`2.4%` cycles**, `2.4%` non-term, `1.3 GiB` VRAM headroom |
+| **Standard 28-Layer Hybrid (Recommended for 2 GB P600)** | All 28 dense attention + shared experts + 8-bit KV cache on Quadro P600; routed MoE experts + embeddings on CPU | **42-Task Suite: `41/42` (97.6%)** (`12/12` Math · `9/10` Code · `12/12` No-Hallu · `8/8` Anti-Rep)<br>**Unseen 48-Task Holdout: `37/48` (77.1%)** (`21/24` Python Assert · `3/4` Stdio · `6/10` Math · `4/6` Abstain · `3/4` QA · `0` timeouts) | `7.18 tok/s` | **`10.46 tok/s`** (`11.05` peak) | **`727 / 2,048 MiB`** (`45 °C`) | **`2.4%` cycles** on 42-task suite, `1.3 GiB` VRAM headroom |
 | *Split Looped Mode (Not recommended on 2 GB VRAM)* | Dense attention + looped adapters on Quadro P600; routed MoE experts on CPU | 16-Task Hard Subset: `5–6/16` (Degraded) | `17.70 tok/s` | `8.31–8.85 tok/s` | `1,929 / 2,047 MiB` (`56 °C`) | `44–50%` cycles because looped layers 12–17 are split across GPU and CPU |
 | *Partial GPU Layer Offload (`-ngl 12` with loop)* | Layers 0–11 on GPU, 12–27 on CPU | — | `17.45 tok/s` | `9.71 tok/s` | `1,951 MiB` | Incompatible with GPU-resident looped/overlay tensors |
 
